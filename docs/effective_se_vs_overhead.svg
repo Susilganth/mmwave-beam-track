@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="410" viewBox="0 0 760 410" font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+<rect width="760" height="410" fill="#0d1117" rx="12"/>
+<rect x="70" y="56" width="662" height="296" fill="#161b22" rx="6"/>
+<text x="380.0" y="32" fill="#e6edf3" font-size="16" font-weight="600" text-anchor="middle">Net Effective Spectral Efficiency vs. SNR (With Probe Overhead)</text>
+<line x1="70" y1="352.0" x2="732" y2="352.0" stroke="#30363d" stroke-dasharray="3,4"/>
+<text x="60" y="356.0" fill="#8b949e" font-size="11" text-anchor="end">0.00</text>
+<line x1="70" y1="278.0" x2="732" y2="278.0" stroke="#30363d" stroke-dasharray="3,4"/>
+<text x="60" y="282.0" fill="#8b949e" font-size="11" text-anchor="end">1.44</text>
+<line x1="70" y1="204.0" x2="732" y2="204.0" stroke="#30363d" stroke-dasharray="3,4"/>
+<text x="60" y="208.0" fill="#8b949e" font-size="11" text-anchor="end">2.89</text>
+<line x1="70" y1="130.0" x2="732" y2="130.0" stroke="#30363d" stroke-dasharray="3,4"/>
+<text x="60" y="134.0" fill="#8b949e" font-size="11" text-anchor="end">4.33</text>
+<line x1="70" y1="56.0" x2="732" y2="56.0" stroke="#30363d" stroke-dasharray="3,4"/>
+<text x="60" y="60.0" fill="#8b949e" font-size="11" text-anchor="end">5.77</text>
+<text x="70.0" y="370" fill="#8b949e" font-size="11" text-anchor="middle">0 dB</text>
+<text x="235.5" y="370" fill="#8b949e" font-size="11" text-anchor="middle">5 dB</text>
+<text x="401.0" y="370" fill="#8b949e" font-size="11" text-anchor="middle">10 dB</text>
+<text x="566.5" y="370" fill="#8b949e" font-size="11" text-anchor="middle">15 dB</text>
+<text x="732.0" y="370" fill="#8b949e" font-size="11" text-anchor="middle">20 dB</text>
+<polyline fill="none" stroke="#f778ba" stroke-width="2.6" points="70.0,334.1 235.5,313.9 401.0,285.0 566.5,251.0 732.0,214.4"/>
+<circle cx="70.0" cy="334.1" r="3.8" fill="#f778ba"/>
+<circle cx="235.5" cy="313.9" r="3.8" fill="#f778ba"/>
+<circle cx="401.0" cy="285.0" r="3.8" fill="#f778ba"/>
+<circle cx="566.5" cy="251.0" r="3.8" fill="#f778ba"/>
+<circle cx="732.0" cy="214.4" r="3.8" fill="#f778ba"/>
+<rect x="82" y="67" width="14" height="3" fill="#f778ba" rx="1"/>
+<text x="102" y="72" fill="#e6edf3" font-size="11">Exhaustive (64 probes)</text>
+<polyline fill="none" stroke="#58a6ff" stroke-width="2.6" points="70.0,336.6 235.5,319.1 401.0,293.7 566.5,263.0 732.0,228.9"/>
+<circle cx="70.0" cy="336.6" r="3.8" fill="#58a6ff"/>
+<circle cx="235.5" cy="319.1" r="3.8" fill="#58a6ff"/>
+<circle cx="401.0" cy="293.7" r="3.8" fill="#58a6ff"/>
+<circle cx="566.5" cy="263.0" r="3.8" fill="#58a6ff"/>
+<circle cx="732.0" cy="228.9" r="3.8" fill="#58a6ff"/>
+<rect x="82" y="86" width="14" height="3" fill="#58a6ff" rx="1"/>
+<text x="102" y="91" fill="#e6edf3" font-size="11">Hierarchical (16 probes)</text>
+<polyline fill="none" stroke="#f0883e" stroke-width="2.6" points="70.0,325.4 235.5,295.3 401.0,252.3 566.5,201.4 732.0,146.3"/>
+<circle cx="70.0" cy="325.4" r="3.8" fill="#f0883e"/>
+<circle cx="235.5" cy="295.3" r="3.8" fill="#f0883e"/>
+<circle cx="401.0" cy="252.3" r="3.8" fill="#f0883e"/>
+<circle cx="566.5" cy="201.4" r="3.8" fill="#f0883e"/>
+<circle cx="732.0" cy="146.3" r="3.8" fill="#f0883e"/>
+<rect x="82" y="105" width="14" height="3" fill="#f0883e" rx="1"/>
+<text x="102" y="110" fill="#e6edf3" font-size="11">Kinematic (5 probes)</text>
+<polyline fill="none" stroke="#3fb950" stroke-width="2.6" points="70.0,318.4 235.5,280.3 401.0,226.1 566.5,161.8 732.0,92.6"/>
+<circle cx="70.0" cy="318.4" r="3.8" fill="#3fb950"/>
+<circle cx="235.5" cy="280.3" r="3.8" fill="#3fb950"/>
+<circle cx="401.0" cy="226.1" r="3.8" fill="#3fb950"/>
+<circle cx="566.5" cy="161.8" r="3.8" fill="#3fb950"/>
+<circle cx="732.0" cy="92.6" r="3.8" fill="#3fb950"/>
+<rect x="82" y="124" width="14" height="3" fill="#3fb950" rx="1"/>
+<text x="102" y="129" fill="#e6edf3" font-size="11">Blockage-Aware (Adaptive)</text>
+<text x="401.0" y="394" fill="#e6edf3" font-size="12" text-anchor="middle">Data SNR (dB)</text>
+<text x="20" y="204.0" fill="#e6edf3" font-size="12" text-anchor="middle" transform="rotate(-90 20 204.0)">Effective SE (bps/Hz)</text>
+</svg>

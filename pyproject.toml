@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mmwave-beam-track"
+version = "0.1.0"
+description = "5G NR mmWave (FR2, 28 GHz) predictive & blockage-aware beam management benchmark."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Susilganth" }]
+keywords = ["5g", "mmwave", "fr2", "beam-management", "beam-tracking", "kalman", "wireless", "3gpp"]
+dependencies = ["numpy>=1.24"]
+
+[project.scripts]
+mmwave-beam-track = "mmwave_beam_track.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

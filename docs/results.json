@@ -1,0 +1,99 @@
+{
+  "rows": [
+    {
+      "name": "Exhaustive (64 probes)",
+      "avg_probes": 64.0,
+      "overhead_pct": 50.0,
+      "overhead_saved_pct": 0.0,
+      "gain_ratio": 0.8244,
+      "outage_pct": 18.14,
+      "eff_se_bps_hz": 1.306,
+      "recovery_slots": 1.5,
+      "recoveries": 0.0
+    },
+    {
+      "name": "Hierarchical (16 probes)",
+      "avg_probes": 16.0,
+      "overhead_pct": 12.5,
+      "overhead_saved_pct": 75.0,
+      "gain_ratio": 0.3866,
+      "outage_pct": 62.6,
+      "eff_se_bps_hz": 1.137,
+      "recovery_slots": 7.35,
+      "recoveries": 0.0
+    },
+    {
+      "name": "Kinematic (5 probes)",
+      "avg_probes": 5.06,
+      "overhead_pct": 3.95,
+      "overhead_saved_pct": 92.1,
+      "gain_ratio": 0.6258,
+      "outage_pct": 38.08,
+      "eff_se_bps_hz": 1.944,
+      "recovery_slots": 26.65,
+      "recoveries": 0.0
+    },
+    {
+      "name": "Blockage-Aware (Adaptive)",
+      "avg_probes": 8.22,
+      "overhead_pct": 6.42,
+      "overhead_saved_pct": 87.2,
+      "gain_ratio": 0.8261,
+      "outage_pct": 18.11,
+      "eff_se_bps_hz": 2.455,
+      "recovery_slots": 12.1,
+      "recoveries": 11.65
+    }
+  ],
+  "snr_grid": [
+    0,
+    5,
+    10,
+    15,
+    20
+  ],
+  "se_curves": {
+    "Exhaustive (64 probes)": [
+      0.349,
+      0.744,
+      1.306,
+      1.97,
+      2.683
+    ],
+    "Hierarchical (16 probes)": [
+      0.3,
+      0.642,
+      1.137,
+      1.735,
+      2.4
+    ],
+    "Kinematic (5 probes)": [
+      0.519,
+      1.106,
+      1.944,
+      2.937,
+      4.012
+    ],
+    "Blockage-Aware (Adaptive)": [
+      0.655,
+      1.398,
+      2.455,
+      3.709,
+      5.059
+    ]
+  },
+  "n_episodes": 20,
+  "config": {
+    "n_tx": 64,
+    "n_beams": 64,
+    "n_slots": 240,
+    "angle_min_deg": -60.0,
+    "angle_max_deg": 60.0,
+    "blockage_start": 90,
+    "blockage_end": 140,
+    "blockage_loss_db": 22.0,
+    "reflection_gain_db": -6.0,
+    "probe_snr_db": 12.0,
+    "angular_speed_deg_per_slot": 0.55
+  }
+}
